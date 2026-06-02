@@ -1,0 +1,14 @@
+f:\C#\Frontend\bin\Debug\net10.0\Frontend.exe
+f:\C#\Frontend\bin\Debug\net10.0\Frontend.deps.json
+f:\C#\Frontend\bin\Debug\net10.0\Frontend.runtimeconfig.json
+f:\C#\Frontend\bin\Debug\net10.0\Frontend.dll
+f:\C#\Frontend\bin\Debug\net10.0\Frontend.pdb
+f:\C#\Frontend\obj\Debug\net10.0\Frontend.GeneratedMSBuildEditorConfig.editorconfig
+f:\C#\Frontend\obj\Debug\net10.0\Frontend.AssemblyInfoInputs.cache
+f:\C#\Frontend\obj\Debug\net10.0\Frontend.AssemblyInfo.cs
+f:\C#\Frontend\obj\Debug\net10.0\Frontend.csproj.CoreCompileInputs.cache
+f:\C#\Frontend\obj\Debug\net10.0\Frontend.dll
+f:\C#\Frontend\obj\Debug\net10.0\refint\Frontend.dll
+f:\C#\Frontend\obj\Debug\net10.0\Frontend.pdb
+f:\C#\Frontend\obj\Debug\net10.0\Frontend.genruntimeconfig.cache
+f:\C#\Frontend\obj\Debug\net10.0\ref\Frontend.dll
